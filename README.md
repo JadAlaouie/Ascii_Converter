@@ -96,6 +96,12 @@ int main(int argc, char *argv[]){
 gcc -fdiagnostics-color=always -g Ascii_Converter.c -o Ascii_Converter.exe
 ```
 
+## Demo
+
+
+![Output Example](https://github.com/user-attachments/assets/ae4896f9-a3b9-46d2-a0eb-cedce68b6bfb)
+
+
 ## Usage
 
 ```bash
@@ -129,7 +135,8 @@ The STB library supports:
 ```
 root/
 │   Ascii_Converter.c
-│   your_image.png
+│   linus.png
+│   README.md
 │       
 └───stb/
         stb_image.h
