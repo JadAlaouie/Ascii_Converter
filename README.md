@@ -127,13 +127,9 @@ The STB library supports:
 ## File Structure
 
 ```
-Fun Projects/
+root/
 │   Ascii_Converter.c
 │   your_image.png
-│   README.md
-│   
-├───.vscode/
-│       tasks.json
 │       
 └───stb/
         stb_image.h
